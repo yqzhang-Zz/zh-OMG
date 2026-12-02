@@ -331,7 +331,7 @@ OMG成员分属不同特别兴趣小组 (SIG: Special Interest Group)，包括�
       <span class="tag">在读</span> <span class="tag tag-sigcdc">SIGCDC</span> <span class="tag tag-sigllm">SIGLLM</span> <span class="tag tag-sigmta">SIGMTA</span>
       <p><strong>预计去向：</strong> 中科院计算所</p>
       <p><strong>研究方向：</strong> 无监督联邦学习与大语言模型应用</p>
-      <p><strong>主要成果：</strong> 主持国家级大创项目；在SCI一区Top期刊如IoTJ'26和国际知名学术会议如CIKM'26等发表系列学术论文。</p>
+      <p><strong>主要成果：</strong> 主持国家级大创项目；在SCI一区Top期刊如IoTJ'26和国际顶级学术会议如AAAI'27和CIKM'26等发表系列学术论文。</p>
     </div>
   </div>
 
