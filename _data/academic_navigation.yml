@@ -1,0 +1,8 @@
+language: zh
+default_section: students
+home: /zh/
+language_switch: null
+links:
+- key: home
+  title: 个人主页
+  url: /zh/

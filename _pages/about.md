@@ -15,6 +15,7 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
+<nav class="ap-contents" aria-label="页内目录"><a href="#about-OMG" target="_self">简介</a><a href="#values-and-goals" target="_self">价值观与目标</a><a href="#entry-requirements" target="_self">申请与考核</a><a href="#OMG-members" target="_self">学生风采</a><a href="#OMG-album" target="_self">影像</a></nav>
 <span class='anchor' id='about-OMG'></span>
 
 <h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">ℹ️ 学生培养情况</h1>
@@ -752,7 +753,16 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
 }
 
 
-.photo-note.pos-lowest { margin-top: -5%; }
+ .photo-note.pos-lowest { margin-top: -5%; }
+.conference-pair {
+  column-span: all;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 30px;
+  align-items: start;
+}
+.conference-pair .photo-item { min-width: 0; }
+@media(max-width:600px) { .conference-pair { grid-template-columns: minmax(0,1fr); } }
 
 @media (max-width: 600px) {
   .photo-note { margin-right: -1%; }
@@ -763,7 +773,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
 .student-album {
   position: relative;
   margin: 1.25em 0 0;
-  text-align: center;
+  text-align: left;
 }
 .student-album > input {
   position: absolute;
@@ -782,6 +792,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
   cursor: pointer;
   white-space: nowrap;
 }
+.student-album > label:first-of-type { margin-left: 0; padding-left: 0; }
 .student-album > label:hover,
 .student-album > input:checked + label {
   border-bottom-color: #1a365d;
@@ -827,6 +838,24 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
   <input type="radio" name="album" id="album-daily" aria-controls="photos-daily"><label for="album-daily" id="label-daily">师生日常</label>
 
   <div class="photo-wall" id="photos-conferences" role="region" aria-labelledby="label-conferences">
+    <div class="conference-pair">
+    <div class="photo-item">
+      <img src="images/icdm-2026-award.svg" alt="ICDM 2026 颁奖典礼：领奖瞬间与各奖次获奖代表合影" class="photo-img" width="2048" height="2543" loading="lazy">
+      <div class="photo-note pos-lowest">
+        <div class="photo-pin"></div>
+        <strong>2026年11月·沈阳</strong>
+        论文《<a href="/zh-publications/#paper-C058" target="_self">When Prediction Shapes the Future…</a>》获ICDM'26 BlueSky Paper Award 一等奖（First Prize），摄于颁奖典礼。
+      </div>
+    </div>
+    <div class="photo-item">
+      <img src="images/icdm-2026-poster.svg" alt="ICDM 2026 会场合影与学生讲解 Seeing Time 论文海报" class="photo-img" width="1706" height="2583" loading="lazy">
+      <div class="photo-note pos-lowest">
+        <div class="photo-pin"></div>
+        <strong>2026年11月·沈阳</strong>
+        与本科科研生邓誉铭（左一）、谭泽熙（左二）、谢涛（右二）参加<a href="/zh-publications/#paper-C059" target="_self" title="海报论文：Seeing Time">ICDM'26</a>国际学术会议，于会场合影留念。
+      </div>
+    </div>
+    </div>
     <div class="photo-item">
       <img src="images/KDD26会场.jpg" alt="KDD 2026 谢涛同学会场照片" class="photo-img" width="2160" height="4500" loading="lazy">
       <div class="photo-note pos-lowest">
@@ -947,21 +976,6 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
     </div>
   </div>
 </div>
-
-<script>
-  // 窄屏下完成页内跳转后收起导航，避免菜单挡住学生卡片或影像分类。
-  (function () {
-    const nav = document.getElementById('site-nav');
-    if (!nav) return;
-    const menu = nav.querySelector('.hidden-links');
-    const toggle = nav.querySelector('button');
-    if (!menu || !toggle) return;
-    toggle.setAttribute('aria-label', '切换导航菜单');
-    nav.addEventListener('click', function (event) {
-      if (event.target.closest('a') && !menu.classList.contains('hidden')) toggle.click();
-    });
-  })();
-</script>
 
 <div style="margin-top: 60px;">
   
