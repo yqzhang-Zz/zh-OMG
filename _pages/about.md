@@ -754,15 +754,21 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
 
 
  .photo-note.pos-lowest { margin-top: -5%; }
-.conference-pair {
-  column-span: all;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0 30px;
-  align-items: start;
+/* 宽屏沿用照片墙的列宽；窄屏保留两张拼图的原有顺序。 */
+.conference-pair { display: contents; }
+@media (max-width: 900px) {
+  .conference-pair {
+    column-span: all;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 30px;
+    align-items: start;
+  }
+  .conference-pair .photo-item { min-width: 0; }
 }
-.conference-pair .photo-item { min-width: 0; }
-@media(max-width:600px) { .conference-pair { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 600px) {
+  .conference-pair { grid-template-columns: minmax(0, 1fr); }
+}
 
 @media (max-width: 600px) {
   .photo-note { margin-right: -1%; }
