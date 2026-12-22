@@ -300,7 +300,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
     </div>
     <div class="student-body">
       <span class="tag">在读</span> <span class="tag tag-sigmta">时序分析</span> <span class="tag tag-sigllm">大语言模型</span>
-      <p><strong>预计去向：</strong> 南方科技大学（直博）</p>
+      <p><strong>毕业去向：</strong> 南方科技大学（直博）</p>
       <p><strong>研究方向：</strong> 无监督时序数据表征学习</p>
       <p><strong>主要成果：</strong> 获本科生国家奖学金；发表多篇CCF-A/B/SCI一区Top论文，如AAAI'26，TNNLS'25；科研成果获计设大赛国赛一等奖；获评“星耀工大·科创之星”。</p>
     </div>
@@ -316,7 +316,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
     </div>
     <div class="student-body">
       <span class="tag">在读</span> <span class="tag tag-sigmta">时序分析</span>
-      <p><strong>预计去向：</strong> 中国科学院大学（直博）</p>
+      <p><strong>毕业去向：</strong> 中国科学院大学（直博）</p>
       <p><strong>研究方向：</strong> 时序数据表征学习与分类</p>
       <p><strong>主要成果：</strong> 发表多篇学术会议论文，包括SIGKDD'26 (CCF-A), BIBM'25 (CCF-B), ICDM'26 (获BlueSky Paper Award一等奖)；时序分类成果获中国大学生计算机设计大赛国赛一等奖。</p>
     </div>
@@ -332,7 +332,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
     </div>
     <div class="student-body">
       <span class="tag">在读</span> <span class="tag tag-sigcdc">无监督机器学习</span> <span class="tag tag-sigllm">大语言模型</span> <span class="tag tag-sigmta">时序分析</span>
-      <p><strong>预计去向：</strong> 中科院计算所</p>
+      <p><strong>毕业去向：</strong> 中科院计算所</p>
       <p><strong>研究方向：</strong> 无监督联邦学习与大语言模型应用</p>
       <p><strong>主要成果：</strong> 主持国家级大创项目；在SCI一区Top期刊如IoTJ'26和国际顶级学术会议如AAAI'27和CIKM'26等发表系列学术论文。</p>
     </div>
