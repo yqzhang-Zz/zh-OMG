@@ -944,11 +944,19 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
 
   <div class="photo-wall" id="photos-daily" role="region" aria-labelledby="label-daily">
     <div class="photo-item">
+      <img src="images/2026-year-end.webp" alt="离开广工当天与同学们的聚餐合影，桌上是十封卡通录用信" class="photo-img" width="2048" height="1536" loading="lazy">
+      <div class="photo-note pos-lowest" style="margin-top: -2%;">
+        <div class="photo-pin"></div>
+        <strong>2026年12月·广州</strong>
+        学期末与本科科研生聚餐合影留念，祝大家在2027年顶刊顶会稿稿都中！
+      </div>
+    </div>
+    <div class="photo-item">
       <img src="images/2026教师节合影.jpg" alt="2026教师节慰问合影" class="photo-img" width="2160" height="3330" loading="lazy">
       <div class="photo-note pos-lowest">
         <div class="photo-pin"></div>
         <strong>2026年9月·广州</strong>
-        教师节，和研一新生及研究时序分析的本科科研生在办公室合影留念。
+        教师节和研一新生及研究时序分析的本科科研生在办公室合影留念。
       </div>
     </div>
     <div class="photo-item">
