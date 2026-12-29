@@ -331,7 +331,7 @@ OMG具体研究方向可参考本人主页所列论文和科研课题。组内**
       </div>
     </div>
     <div class="student-body">
-      <span class="tag">在读</span> <span class="tag tag-sigcdc">无监督机器学习</span> <span class="tag tag-sigllm">大语言模型</span> <span class="tag tag-sigmta">时序分析</span>
+      <span class="tag">在读</span> <span class="tag tag-sigcdc">无监督机器学习</span> <span class="tag tag-sigllm">大语言模型</span>
       <p><strong>毕业去向：</strong> 中科院计算所</p>
       <p><strong>研究方向：</strong> 无监督联邦学习与大语言模型应用</p>
       <p><strong>主要成果：</strong> 主持国家级大创项目；在SCI一区Top期刊如IoTJ'26和国际顶级学术会议如AAAI'27和CIKM'26等发表系列学术论文。</p>
